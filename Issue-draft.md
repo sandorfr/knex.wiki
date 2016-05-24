@@ -1,0 +1,2 @@
+mssql : Group by queries tries to select non aggregated columns
+looks like this is ok with mysql (http://stackoverflow.com/questions/13999817/reason-for-column-is-invalid-in-the-select-list-because-it-is-not-contained-in-e)
